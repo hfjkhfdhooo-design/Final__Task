@@ -1,0 +1,9 @@
+const welcomeButton = document.getElementById('welcomeBtn');
+const welcomeMessage = document.getElementById('welcomeMessage');
+
+if (welcomeButton && welcomeMessage) {
+  welcomeButton.addEventListener('click', function () {
+    welcomeMessage.textContent = 'أهلًا وسهلًا بكِ يا ايرينى! نتمنى لكِ قراءة ممتعة ومفيدة 🌸';
+    welcomeButton.textContent = 'شكرًا لزيارتك';
+  });
+}
